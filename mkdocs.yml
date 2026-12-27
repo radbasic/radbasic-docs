@@ -20,6 +20,7 @@ plugins:
 nav:
   - Home: index.md
   - Getting Started: getting-started
+  - IDE: ide
   - Language Reference: language-reference
   - Resources: resources
   - Support: support
