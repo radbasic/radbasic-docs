@@ -40,6 +40,14 @@ RAD Basic is a modern compiler for VB6 — open your existing projects and compi
 
     [Getting Started](getting-started/index.md)
 
+-   **IDE**
+
+    ---
+
+    Configure and use the RAD Basic IDE, including build events.
+
+    [IDE](ide/index.md)
+
 -   **Language Reference**
 
     ---
